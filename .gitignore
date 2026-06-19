@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Dependencies / build
+node_modules/
+vendor/
+*.log
+
+# Environment
+.env
+.env.*
